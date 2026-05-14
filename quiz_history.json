@@ -1,0 +1,191 @@
+[
+  {
+    "correct": 1,
+    "total": 1,
+    "mode": "Practice",
+    "missed_questions": []
+  },
+  {
+    "correct": 1,
+    "total": 1,
+    "mode": "Practice",
+    "missed_questions": []
+  },
+  {
+    "correct": 1,
+    "total": 1,
+    "mode": "Practice",
+    "missed_questions": []
+  },
+  {
+    "correct": 0,
+    "total": 1,
+    "mode": "Practice",
+    "timed_out": false,
+    "missed_questions": [
+      {
+        "prompt": "A Security+ practice question gives this scenario: XML input references an external entity that reads local files. What is the BEST identification?",
+        "choices": [
+          "a) Session fixation",
+          "b) CSRF",
+          "c) XML external entity attack",
+          "d) XSS"
+        ],
+        "selected": "d",
+        "selected_text": "d) XSS",
+        "correct": "c",
+        "correct_text": "c) XML external entity attack"
+      }
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 1,
+    "mode": "Practice",
+    "timed_out": false,
+    "missed_questions": [
+      {
+        "prompt": "A manager wants proof that a user cannot deny approving a change in the code repository. Which concept is being requested?",
+        "choices": [
+          "a) Federation",
+          "b) Non-repudiation",
+          "c) Obfuscation",
+          "d) Deterrence"
+        ],
+        "selected": "a",
+        "selected_text": "a) Federation",
+        "correct": "b",
+        "correct_text": "b) Non-repudiation",
+        "explanation": "Your choice, Federation, does not best match the main clue in the question. The correct answer is Non-repudiation because it is the option that directly fits the described Security+ concept or control."
+      }
+    ]
+  },
+  {
+    "correct": 0,
+    "total": 1,
+    "mode": "Practice",
+    "timed_out": false,
+    "missed_questions": [
+      {
+        "prompt": "For Security+ data protection, health treatment record. Which answer fits best?",
+        "choices": [
+          "a) NTP",
+          "b) Protected health information",
+          "c) Pass-the-hash",
+          "d) Screened subnet"
+        ],
+        "selected": "a",
+        "selected_text": "a) NTP",
+        "correct": "b",
+        "correct_text": "b) Protected health information",
+        "explanation": "Your choice, NTP, does not match the key clue in the scenario. The scenario describes acceptable data loss, which defines RPO."
+      }
+    ]
+  },
+  {
+    "correct": 3,
+    "total": 10,
+    "mode": "Practice",
+    "timed_out": false,
+    "missed_questions": [
+      {
+        "prompt": "Which port and protocol does LDAP use?",
+        "choices": [
+          "a) 636 UDP",
+          "b) 88 UDP",
+          "c) 3268 TCP",
+          "d) 389 TCP"
+        ],
+        "selected": "c",
+        "selected_text": "c) 3268 TCP",
+        "correct": "d",
+        "correct_text": "d) 389 TCP",
+        "explanation": "Your choice, 3268 TCP, does not best match the main clue in the question. The correct answer is 389 TCP because it is the option that directly fits the described Security+ concept or control."
+      },
+      {
+        "prompt": "An exam scenario describes login using security question and password. What is the most accurate interpretation?",
+        "choices": [
+          "a) Federation failure",
+          "b) Data masking",
+          "c) One factor because both are knowledge",
+          "d) Certificate revocation"
+        ],
+        "selected": "b",
+        "selected_text": "b) Data masking",
+        "correct": "c",
+        "correct_text": "c) One factor because both are knowledge",
+        "explanation": "Your choice, Data masking, does not match the key clue in the scenario. The attacker uses a made-up situation to gain trust, which is pretexting."
+      },
+      {
+        "prompt": "A security analyst compares scan results and business impact to decide which vulnerabilities must be fixed first. What process is this?",
+        "choices": [
+          "a) Waterfall development",
+          "b) Dumpster diving",
+          "c) Vulnerability prioritization",
+          "d) DNS poisoning"
+        ],
+        "selected": "b",
+        "selected_text": "b) Dumpster diving",
+        "correct": "c",
+        "correct_text": "c) Vulnerability prioritization",
+        "explanation": "Your choice, Dumpster diving, does not best match the main clue in the question. The correct answer is Vulnerability prioritization because it is the option that directly fits the described Security+ concept or control."
+      },
+      {
+        "prompt": "A data governance policy mentions customer Social Security numbers. What classification or concept best applies?",
+        "choices": [
+          "a) WPA3",
+          "b) HIPS",
+          "c) Restricted or confidential data",
+          "d) NAC"
+        ],
+        "selected": "d",
+        "selected_text": "d) NAC",
+        "correct": "c",
+        "correct_text": "c) Restricted or confidential data",
+        "explanation": "Your choice, NAC, does not match the key clue in the scenario. The scenario describes acceptable data loss, which defines RPO."
+      },
+      {
+        "prompt": "An employee reports a compromised website frequently visited by a target group. What social engineering attack is most likely?",
+        "choices": [
+          "a) Watering hole",
+          "b) ARP poisoning",
+          "c) Directory traversal",
+          "d) SQL injection"
+        ],
+        "selected": "b",
+        "selected_text": "b) ARP poisoning",
+        "correct": "a",
+        "correct_text": "a) Watering hole",
+        "explanation": "Your choice, ARP poisoning, does not best match the main clue in the question. The correct answer is Watering hole because it is the option that directly fits the described Security+ concept or control."
+      },
+      {
+        "prompt": "A Security+ scenario describes that a privileged account password is checked out, rotated after use, and monitored. What concept or control BEST matches this situation?",
+        "choices": [
+          "a) Credential stuffing",
+          "b) Open relay",
+          "c) Privileged access management",
+          "d) Guest access"
+        ],
+        "selected": "b",
+        "selected_text": "b) Open relay",
+        "correct": "c",
+        "correct_text": "c) Privileged access management",
+        "explanation": "Your choice, Open relay, does not match the key clue in the scenario. The attacker uses a made-up situation to gain trust, which is pretexting."
+      },
+      {
+        "prompt": "A log shows allowed traffic for FTP control traffic. Which default port/protocol is most likely involved?",
+        "choices": [
+          "a) 389 UDP",
+          "b) 161 TCP",
+          "c) 123 TCP",
+          "d) 21 TCP"
+        ],
+        "selected": "b",
+        "selected_text": "b) 161 TCP",
+        "correct": "d",
+        "correct_text": "d) 21 TCP",
+        "explanation": "Your choice, 161 TCP, does not match the key clue in the scenario. The scenario is asking what the user is permitted to access, which is authorization."
+      }
+    ]
+  }
+]
